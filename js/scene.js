@@ -244,7 +244,7 @@ function muralBoard(stop) {
     c.strokeStyle = '#2b5fa8'; c.lineWidth = 22; c.strokeRect(11, 11, W - 22, H - 22);
     c.strokeStyle = '#b98a2e'; c.lineWidth = 4; c.strokeRect(30, 30, W - 60, H - 60);
     c.fillStyle = '#2b5fa8'; c.textAlign = 'center';
-    c.font = '700 44px "Noto Serif SC Plaque", "Songti SC", serif'; c.fillText(stop.zh.replace(/[《》]/g, '').slice(0, 10), W / 2, 150);
+    c.font = '700 44px "Noto Serif SC Plaque", "Songti SC", serif'; c.fillText((stop.short || stop.zh).replace(/[《》]/g, '').slice(0, 10), W / 2, 150);
     c.fillStyle = '#1b2623'; c.font = '500 30px system-ui, "PingFang SC", "Microsoft YaHei", sans-serif';
     c.fillText('叶耀宗壁画', W / 2, 215);
     c.fillStyle = '#4a5753'; c.font = '26px system-ui, "PingFang SC", "Microsoft YaHei", sans-serif';
@@ -444,7 +444,7 @@ export function createScene(canvas, labelsEl, { onPick, onNear } = {}) {
     const el = document.createElement('button');
     el.className = 'lbl'; el.type = 'button'; el.dataset.id = s.id; el.dataset.theme = s.theme;
     el.style.setProperty('--c', THEMES[s.theme].color);
-    el.innerHTML = `<span class="n">${routeNo[s.id]}</span><span class="t">${s.zh}</span>`;
+    el.innerHTML = `<span class="n">${routeNo[s.id]}</span><span class="t">${s.short || s.zh}</span>`;
     el.setAttribute('aria-label', `第${routeNo[s.id]}站：${s.zh}`);
     el.addEventListener('click', () => onPick && onPick(s.id));
     labelsEl.appendChild(el);

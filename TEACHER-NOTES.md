@@ -10,7 +10,7 @@ The trail has 19 stops in four themes:
 |---|---|
 | 建筑与历史 Architecture and history | 1 宝塔街与“牛车水”、2 店屋与五脚基、12 硕莪巷、17 直落亚逸街 |
 | 宗教场所 Places of worship | 8 马里安曼兴都庙、10 詹美回教堂、11 佛牙寺龙华院、16 天福宫、18 福德祠、19 粤海清庙 |
-| 叶耀宗壁画 Yip Yew Chong's murals | 3 《中秋节》、4 《代书先生》、5 《我在牛车水的家》、6 《牛车水巴刹》与《木屐师傅》、7 《粤剧》、9 旧行业壁画、15 天福宫壁画 |
+| 叶耀宗壁画 Yip Yew Chong's murals | 3 《庆中秋》、4 《写信佬·妙手挥春》、5 《我家牛车水》、6 牛车水巴刹与《木屐与缸瓦铺》、7 《做大戏》、9 Mohamed Ali Lane 四幅壁画、15 《天福宫壁画》 |
 | 红头巾 Samsui women | 13 红头巾：从三水到牛车水、14 三水妇女雕塑 |
 
 每站有：故事（中文，每段可以点 EN 看英文）、词语（拼音和英文）、“找一找”观察任务、一道选择题、一个“想一想”开放问题。最后的“我的反思”有四道题。
@@ -53,9 +53,9 @@ English support is off by default. Students turn it on with the EN button at the
 
 ## 壁画和版权 Murals and copyright
 
-应用里没有叶耀宗壁画的照片，只有文字描述，以及画家网站的链接。学生要到现场或画家网站看壁画。如果想在课件里用壁画照片，请先向画家取得许可。壁画的中文题目是我们的译名。
+应用里没有叶耀宗壁画的照片，只有文字描述，以及画家网站的链接。学生要到现场或画家网站看壁画。如果想在课件里用壁画照片，请先向画家取得许可。书名号里的题目是画家自己的中文题目。每站的来源链接到画家介绍那幅壁画的文章，可以在那里看照片。
 
-The app has no pictures of Yip Yew Chong's murals, only descriptions and a link to his website. Students see the murals on the wall or on his site. To use mural photos in slides, please ask the artist's permission first. The Chinese mural titles are our translations.
+The app has no pictures of Yip Yew Chong's murals, only descriptions and a link to his website. Students see the murals on the wall or on his site. To use mural photos in slides, please ask the artist's permission first. Titles in 《》 are the artist's own Chinese titles. Each stop's sources link to the artist's post about that mural, where his photos can be seen.
 
 ## 和课程的联系 Links to learning outcomes
 

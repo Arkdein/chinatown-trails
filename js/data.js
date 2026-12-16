@@ -17,8 +17,8 @@ export const THEMES = {
     zh: '叶耀宗壁画', en: 'Yip Yew Chong’s murals', color: '#2b5fa8',
     introZh: '叶耀宗出生在牛车水的硕莪巷。他在大学读会计，在金融界工作了大约25年，2015年成为全职画家。他自学画画，第一幅公共壁画《阿妈》在2015年完成，至今画了70多幅壁画，画的大多是1970、80年代新加坡人的生活。',
     introEn: 'Yip Yew Chong was born on Sago Lane in Chinatown. He studied accountancy, worked in finance for about 25 years and became a full-time artist in 2015. Self-taught, he painted his first public mural, Amah, in 2015 and has since painted more than 70 murals, mostly of Singapore life in the 1970s and 80s.',
-    noteZh: '壁画是画家的作品，受版权保护，所以这个应用不放壁画的照片。请到现场看真迹，或到画家的网站欣赏。书名号里的中文题目是我们的译名，不是画家定的。',
-    noteEn: 'The murals are the artist’s copyrighted work, so this app shows no pictures of them. See them on the wall, or on the artist’s own website. The Chinese titles are our translations, not the artist’s own.'
+    noteZh: '壁画是画家的作品，受版权保护，所以这个应用不放壁画的照片。请到现场看真迹，或到画家的网站欣赏。书名号里的中文题目是画家自己定的；画家只定了英文题目的，我们用中文说明，并附上英文原题。',
+    noteEn: 'The murals are the artist’s copyrighted work, so this app shows no pictures of them. See them on the wall, or on the artist’s own website. Chinese titles in 《》 are the artist’s own; where he gave only an English title, we describe it in Chinese and keep his English title.'
   },
   samsui: {
     zh: '红头巾', en: 'Samsui women', color: '#c8242b',
@@ -27,7 +27,7 @@ export const THEMES = {
   }
 };
 
-export const ARTIST_SITE = 'https://www.yipyewchong.com';
+export const ARTIST_SITE = 'https://yipyc.com/blog/category/chinatown/';
 
 export const STOPS = [
   // ───────────── 建筑与历史 ─────────────
@@ -384,15 +384,15 @@ export const STOPS = [
   // ───────────── 叶耀宗壁画 ─────────────
   {
     id: 'm-thk', theme: 'mural', also: ['samsui'],
-    zh: '天福宫壁画', en: 'Thian Hock Keng Mural',
+    zh: '《天福宫壁画》', en: 'Thian Hock Keng Mural',
     lat: 1.281257, lng: 103.847228, where: 'Rear wall of Thian Hock Keng, seen from Amoy Street',
-    year: '2016–2017',
+    year: '2017',
     storyZh: [
-      '在天福宫的后墙上，叶耀宗用中国画卷的方式，画了一幅四十多米长的壁画，讲述福建先辈南来的故事。这幅画是为2017年新加坡福建节而画的。',
+      '在天福宫的后墙上，叶耀宗用中国画卷的方式，画了一幅44米长的壁画，讲述福建先辈南来的故事。这幅画是为2017年新加坡福建节而画的。',
       '画里有离乡的年轻人、在新加坡河边搬运货物的苦力、运水的牛车和甘榜生活。故事一直讲到为新加坡建造第一批组屋的三水妇女，前后跨越一百五十多年。'
     ],
     storyEn: [
-      'On the back wall of Thian Hock Keng, Yip Yew Chong painted a mural more than 40 metres long in the manner of a Chinese scroll, telling the story of the early Hokkien migrants. It was made for the 2017 Singapore Hokkien Festival.',
+      'On the back wall of Thian Hock Keng, Yip Yew Chong painted a mural 44 metres long in the manner of a Chinese scroll, telling the story of the early Hokkien migrants. It was made for the 2017 Singapore Hokkien Festival.',
       'It shows young men leaving home, coolies loading and unloading goods on the Singapore River, bullock carts carrying water and kampong life, and ends with the Samsui women who built the first HDB flats: more than 150 years of migration.'
     ],
     words: [
@@ -412,21 +412,21 @@ export const STOPS = [
       whyZh: '故事以建造组屋的三水妇女作结。', whyEn: 'The story ends with the Samsui women who built HDB flats.'
     },
     think: { zh: '如果要你在这幅壁画后面再加一幕，画今天的新加坡，你会画什么？为什么？', en: 'If you added one more scene showing Singapore today, what would you paint, and why?' },
-    sources: ['cts-thkmural', 'hd-yyc', 'wochinese-murals', 'lp-thkmural'],
+    sources: ['yc-list', 'yc-thk', 'cts-thkmural', 'hd-yyc', 'wochinese-murals', 'lp-thkmural'],
     flags: ['mural']
   },
   {
     id: 'm-midautumn', theme: 'mural',
-    zh: '《中秋节》', en: 'Mid-Autumn Festival',
+    zh: '《庆中秋》', en: 'Mid-Autumn Festival',
     lat: 1.283684, lng: 103.843464, where: 'Back lane of 83 Pagoda Street, behind Lucky Chinatown',
     year: '2018',
     storyZh: [
       '这幅壁画画的是中秋节。2018年9月，叶耀宗在幸运商业中心（Lucky Chinatown）后巷完成这幅画，路过的人可以站在旁边看他作画。',
-      '它是叶耀宗在2016年构想的六幅“牛车水梦”壁画之一，2018至2019年间先完成了四幅。中秋节在农历八月十五，人们赏月、吃月饼、提灯笼。'
+      '它是叶耀宗在2016年构想的“牛车水昔日情怀”（Dreams of Chinatown）六幅壁画之一。六幅都画完了：最早一幅是2018年的《写信佬·妙手挥春》，最后一幅是2023年的《木屐与缸瓦铺》。中秋节在农历八月十五，人们赏月、吃月饼、提灯笼。'
     ],
     storyEn: [
       'This mural shows the Mid-Autumn Festival. Yip finished it in September 2018 in the back lane behind Lucky Chinatown, while passers-by watched him paint.',
-      'It is one of six Chinatown scenes he planned in 2016; the first four were completed in 2018 and 2019. The festival falls on the 15th day of the eighth lunar month, when people admire the moon, eat mooncakes and carry lanterns.'
+      'It is one of six scenes he planned in 2016 for a series he calls Dreams of Chinatown. All six are now painted, from the Letter Writer in 2018 to the Clog Maker in 2023. The festival falls on the 15th day of the eighth lunar month, when people admire the moon, eat mooncakes and carry lanterns.'
     ],
     words: [
       { zh: '月饼', py: 'yuèbing', en: 'mooncake' },
@@ -445,21 +445,21 @@ export const STOPS = [
       whyZh: '五月初五是端午节，正月十五是元宵节。', whyEn: 'The 5th of the 5th month is Duanwu; the 15th of the 1st month is Yuanxiao.'
     },
     think: { zh: '你家怎么过中秋节？和画里几十年前的中秋节相比，有什么不同？', en: 'How does your family celebrate Mid-Autumn? How is it different from the festival in the mural?' },
-    sources: ['indep-midautumn', 'ms-2021'],
+    sources: ['yc-list', 'yc-midautumn', 'indep-midautumn', 'ms-2021'],
     flags: ['mural']
   },
   {
     id: 'm-market', theme: 'mural',
-    zh: '《牛车水巴刹》与《木屐师傅》', en: 'Chinatown Market and The Clog Maker',
-    lat: 1.282887, lng: 103.844394, where: '30 Temple Street, and the wall opposite',
+    zh: '牛车水巴刹与《木屐与缸瓦铺》', short: '巴刹与木屐店', en: 'Chinatown Market and Clog Maker & Kitchenware Shop',
+    lat: 1.282887, lng: 103.844394, where: '30 Temple Street, and the side alley of 25 Temple Street across the road',
     year: '2021, 2023',
     storyZh: [
-      '庙街30号旁边的窄巷里，有一幅三层楼高的壁画。2021年，叶耀宗在现场画了24天，没有打草稿。画里热闹的咖啡店招牌“顺成茶室”，是为了纪念他的父亲；他的母亲在画里出现了两次，经营一个小吃摊。',
-      '对面的《木屐师傅》画的是1960年代开业的老店 Lau Choy Seng，现在由第三代经营。他们以前也帮人做木屐，到了1980年代橡胶拖鞋流行，这门手艺就停了。'
+      '庙街30号的山墙上，有一幅三层楼高的巴刹壁画（画家只给了英文题目 Chinatown Market）。2021年，叶耀宗在雨季里画了24天，没有打草稿。楼下是咖啡店、海味酱油店、理发摊和卖菜卖鱼的巴刹，三楼有一位阿伯往下倒茶。画里热闹的咖啡店招牌“顺成茶室”，是为了纪念他的父亲；他的母亲在画里出现了两次，经营一个小吃摊。',
+      '对面庙街25号的侧巷里是《木屐与缸瓦铺》，画的是1948年开业的老店“劉再成”（Lau Choy Seng）。从前店里一半做木屐、卖木屐，一半卖锅碗瓢盆。到了1980年代橡胶拖鞋流行，木屐生意就停了，缸瓦生意传到第二、第三代，今天还在。'
     ],
     storyEn: [
-      'In the narrow lane beside 30 Temple Street is a mural three storeys high. In 2021 Yip painted it on site over 24 days, without a sketch. The coffee shop sign 順成茶室 honours his father, and his mother appears twice, running a food stall.',
-      'Opposite, The Clog Maker shows Lau Choy Seng, a 1960s shop now run by its third generation. It once made wooden clogs too, until rubber sandals took over in the 1980s.'
+      'On the gable wall of 30 Temple Street is a market scene three storeys high (the artist titled it only in English, Chinatown Market). In 2021 Yip painted it over 24 wet days, without a sketch. Below are a coffee shop, a dried-seafood and soy-sauce shop, a hairdresser and wet-market stalls; on the third storey an uncle pours tea. The coffee shop sign 順成茶室 honours his father, and his mother appears twice, running a food stall.',
+      'Across the road, in the side alley of 25 Temple Street, Clog Maker & Kitchenware Shop shows Lau Choy Seng, opened in 1948. Half the shop made and sold wooden clogs and half sold kitchenware. Clogs gave way to rubber sandals in the 1980s, but the kitchenware business passed to the second and third generations and is still there.'
     ],
     words: [
       { zh: '巴刹', py: 'bāshā', en: 'market (from Malay pasar)' },
@@ -472,7 +472,8 @@ export const STOPS = [
       { zh: '找一找：从三楼倒下来的茶。', en: 'Find the tea being poured from the third storey.' },
       { zh: '找一找：一只壁虎，还有挂在墙上的橡皮圈。', en: 'Find a lizard, and rubber bands hanging on the wall.' },
       { zh: '一个男孩张大嘴巴，等什么跳进去？', en: 'A boy opens his mouth wide. What is about to jump in?' },
-      { zh: '转身看对面墙上正在钉木屐的师傅。', en: 'Turn round to see the clog maker at work on the opposite wall.' }
+      { zh: '找一找：卖蛇和四脚蛇的摊子。', en: 'Find the stall selling snakes and monitor lizards.' },
+      { zh: '过马路，到25号侧巷看做木屐的师傅。', en: 'Cross to the side alley of No. 25 to see the clog maker.' }
     ],
     quiz: {
       qZh: '为什么木屐店后来不再做木屐？', qEn: 'Why did the shop stop making clogs?',
@@ -481,53 +482,56 @@ export const STOPS = [
       whyZh: '1980年代橡胶拖鞋流行，木屐生意就停了。', whyEn: 'Clog-making ended when rubber sandals became popular in the 1980s.'
     },
     think: { zh: '画家把父母画进了壁画里。如果你要为家人画一幅画，你会画什么场景？为什么？', en: 'Yip painted his parents into the mural. If you painted your family, what scene would you choose, and why?' },
-    sources: ['ms-2021', 'timeout-market', 'mccy-kaya'],
+    sources: ['yc-list', 'yc-market', 'yc-clog', 'ms-2021', 'timeout-market', 'mccy-kaya'],
     flags: ['mural']
   },
   {
     id: 'm-home', theme: 'mural',
-    zh: '《我在牛车水的家》', en: 'My Chinatown Home',
-    lat: 1.282404, lng: 103.844251, where: 'Lane beside 30 Smith Street',
+    zh: '《我家牛车水》', en: 'My Chinatown Home',
+    lat: 1.282404, lng: 103.844251, where: '30 Smith Street',
     year: '2019',
     storyZh: [
-      '这幅壁画像把店屋切开一样，让我们看见里面的生活：木头平台床、拿纸剑玩耍的孩子、饭桌上的饭菜，还有两三代人以前常见的家庭用品。',
-      '画的是叶耀宗小时候成长的家。他家在硕莪巷租了店屋里一个小房间，同一层楼最多住了五户人家。'
+      '这幅壁画像把店屋切开一样，让我们看见里面的生活：客厅、几家人一起睡的长木床、饭厅和厨房。当裁缝的祖母在缝百衲被，孩子们在床上下飞行棋，妈妈在厨房煎年糕。',
+      '画的是叶耀宗的第一个家，在硕莪巷一间店屋的二楼，楼下是殡仪馆。他家向屋主租下整层，再分租给另外四户人家。1983年整条街要拆，他们搬进组屋。那块地空了二十多年，2007年在旁边建起了佛牙寺。'
     ],
     storyEn: [
-      'Like a shophouse cut open, this mural lets us see the life inside: a wooden platform bed, children playing with a paper sword, food on the table and household things common two or three generations ago.',
-      'It shows the home Yip grew up in. His family rented one tiny room in a Sago Lane shophouse, where as many as five families shared a floor.'
+      'Like a shophouse cut open, this mural shows the life inside: the living room, the long wooden bed several families slept on, the dining area and the kitchen. His grandmother, a seamstress, sews a patchwork blanket, the children play aeroplane chess, and his mother fries New Year cake.',
+      'It is Yip’s first home, on the second storey of a Sago Lane shophouse above a funeral parlour. His family rented the floor and sublet rooms to four other families. They moved out in 1983 when the street was cleared; the plot stayed empty for over twenty years, and the Buddha Tooth Relic Temple was built beside it in 2007.'
     ],
     words: [
       { zh: '剖面', py: 'pōumiàn', en: 'cross-section' },
+      { zh: '裁缝', py: 'cáifeng', en: 'seamstress, tailor' },
+      { zh: '分租', py: 'fēnzū', en: 'to sublet' },
       { zh: '租', py: 'zū', en: 'to rent' },
       { zh: '用品', py: 'yòngpǐn', en: 'household items' }
     ],
     look: [
       { zh: '数一数画里分成几个房间。', en: 'How many rooms are shown?' },
-      { zh: '哪一样用品你在家里还看得到？', en: 'Which item can you still find at home?' }
+      { zh: '找一找：藤条、蚊香、录音机、壁虎和老鼠夹。', en: 'Find the cane, the mosquito coil, the cassette player, the gecko and the rat trap.' },
+      { zh: '为什么有一个柜子挂在天花板下？猜猜看。', en: 'Why is one cabinet hanging from the ceiling? Make a guess.' }
     ],
     quiz: {
       qZh: '叶耀宗小时候住的那层楼，最多住了几户人家？', qEn: 'Up to how many families shared the floor Yip grew up on?',
       options: [ { zh: '五户', en: 'Five' }, { zh: '一户', en: 'One' }, { zh: '二十户', en: 'Twenty' } ],
       answer: 0,
-      whyZh: '同一层楼最多住了五户人家。', whyEn: 'As many as five families lived on one floor.'
+      whyZh: '他家加上分租的四户，一共五户人家。', whyEn: 'As many as five families lived on one floor.'
     },
     think: { zh: '画里的家具和用品，哪一样今天已经消失了？它的消失说明生活有了什么改变？', en: 'Which item in the mural has disappeared from homes today? What change in daily life does that show?' },
-    sources: ['cts-home', 'scmp-murals', 'biblioasia-yyc'],
+    sources: ['yc-list', 'yc-home', 'cts-home', 'scmp-murals', 'biblioasia-yyc'],
     flags: ['mural']
   },
   {
     id: 'm-opera', theme: 'mural',
-    zh: '《粤剧》', en: 'Cantonese Opera',
-    lat: 1.282296, lng: 103.845147, where: '5 Temple Street, at South Bridge Road',
+    zh: '《做大戏》', en: 'Cantonese Opera',
+    lat: 1.282296, lng: 103.845147, where: 'Temple Street, on the gable wall of 252 South Bridge Road',
     year: '2019',
     storyZh: [
       '在庙街和桥南路的交界，叶耀宗画了一台街头粤剧。1960年代，看戏是牛车水人喜爱的娱乐；到了1970、80年代，简陋的木戏台上还常有画着脸谱、穿着鲜艳戏服的演员在演出。',
-      '画里有台上的演员、正在准备的后台、看得入迷的大人小孩，还有戏台旁的小贩。'
+      '叶耀宗小时候常跟着姑妈到处看大戏。他从2015年就想画这幅画，花了三年才取得各方同意，2019年4月用十天画完，还借这幅画为公益金筹款。画里有台上的演员、正在准备的后台、看得入迷的大人小孩，还有来做生意的流动小贩。'
     ],
     storyEn: [
       'At the corner of Temple Street and South Bridge Road, Yip painted a street opera. Opera was a favourite entertainment in Chinatown in the 1960s, and through the 1970s and 80s actors in painted faces and bright costumes still performed on rickety wooden stages.',
-      'The mural shows performers on stage, the backstage area, children and adults watching, and food sellers beside the stage.'
+      'As a boy, Yip followed his aunt to opera performances all over Chinatown. He dreamt of this mural from 2015, spent three years winning the approvals, painted it over ten days in April 2019, and used it to raise funds for the Community Chest. It shows performers on stage, the backstage area, children and adults watching, and the mobile food stalls that came for the crowd.'
     ],
     words: [
       { zh: '粤剧', py: 'yuèjù', en: 'Cantonese opera' },
@@ -546,24 +550,25 @@ export const STOPS = [
       whyZh: '粤剧就是用广东话（粤语）演唱的戏曲。', whyEn: 'Cantonese opera is sung in Cantonese.'
     },
     think: { zh: '从前的人在街上一起看戏，今天的人各自在手机上看视频。娱乐方式改变了，社区生活有什么不同？', en: 'People once watched opera together in the street; today we watch videos alone on our phones. How has this changed community life?' },
-    sources: ['mccy-kaya', 'scmp-murals', 'cts-opera'],
+    sources: ['yc-list', 'yc-opera', 'mccy-kaya', 'scmp-murals', 'cts-opera'],
     flags: ['mural']
   },
   {
     id: 'm-letter', theme: 'mural', also: ['samsui'],
-    zh: '《代书先生》', en: 'The Letter Writer',
+    zh: '《写信佬·妙手挥春》', en: 'Letter Writer',
     lat: 1.282942, lng: 103.842920, where: 'New Bridge Centre, 336 Smith Street',
     year: '2018',
     storyZh: [
       '很多早期移民不会读写，要寄信回家，就请“代书先生”帮忙写信、读信。代书先生让离乡的人和家人保持联系。',
-      '三水妇女也常请代书先生替她们写家书。叶耀宗在新桥路口的墙上画下了一位正在工作的代书先生。'
+      '他们也替人写春联和神台上的字，所以叫“妙手挥春”。三水妇女也常请他们写家书。1983年牛车水大厦落成以前，街上常见这样的摊子。叶耀宗在史密斯街靠新桥路的一面墙上画了这幅画，这是他和两个孩子一起画的第一幅壁画。'
     ],
     storyEn: [
       'Many early migrants could not read or write, so they paid a letter writer to write and read their letters home. Letter writers kept migrants in touch with their families.',
-      'Samsui women, too, hired letter writers to write home. Yip painted a letter writer at work on a wall at the New Bridge Road end of Smith Street.'
+      'They also wrote New Year couplets and calligraphy for family altars, hence the second half of the title. Samsui women, too, hired them to write home. Such stalls were a common sight until traders moved into Chinatown Complex in 1983. Yip painted this one at the New Bridge Road end of Smith Street, the first mural he painted with his two children.'
     ],
     words: [
       { zh: '代书', py: 'dàishū', en: 'to write for someone' },
+      { zh: '挥春', py: 'huīchūn', en: 'New Year calligraphy' },
       { zh: '家书', py: 'jiāshū', en: 'letter home' },
       { zh: '离乡', py: 'líxiāng', en: 'to leave one’s hometown' }
     ],
@@ -578,20 +583,22 @@ export const STOPS = [
       whyZh: '代书先生替不会读写的人写信和读信。', whyEn: 'They wrote and read letters for people who could not.'
     },
     think: { zh: '今天我们一秒钟就能把信息传回家。一封要寄好几个星期的家书，对移民和家人有什么意义？', en: 'Today a message reaches home in a second. What did a letter that took weeks to arrive mean to migrants and their families?' },
-    sources: ['cts-letter', 'nlb-samsui'],
+    sources: ['yc-list', 'yc-letter', 'cts-letter', 'nlb-samsui'],
     flags: ['mural']
   },
   {
     id: 'm-oldtrades', theme: 'mural', also: ['samsui'],
-    zh: 'Mohamed Ali Lane 的旧行业壁画', en: 'Old trades on Mohamed Ali Lane',
-    lat: 1.282686, lng: 103.845801, where: '227 South Bridge Road, at Mohamed Ali Lane',
-    year: '2018–2019',
+    zh: 'Mohamed Ali Lane 的四幅壁画', short: '旧行业四幅壁画', en: 'Four murals on Mohamed Ali Lane',
+    lat: 1.282686, lng: 103.845801, where: 'Mohamed Ali Lane, on the side wall of 227 South Bridge Road',
+    year: '2018',
     storyZh: [
-      '在桥南路和 Mohamed Ali Lane 的转角，叶耀宗画了几种旧行业：卖旧式零食的“嘛嘛店”（mamak store）、做舞狮头的师傅，还有卖纸面具和玩偶的小贩。',
+      '桥南路227号的侧墙上，有叶耀宗2018年画的四幅壁画（画家只给了英文题目）：纸面具与玩偶小贩（Paper Mask & Puppet Seller）、嘛嘛店（Mamak Store）、舞狮头师傅（Lion Dance Head Maker）和窗（The Window）。',
+      '嘛嘛店画的是他小时候在硕莪巷常去的 Abdul Kadir 杂货店；“窗”这幅画让我们看见 Kadir 一家和做狮头的李家，不同种族、语言和宗教的人家，从前住在同一间店屋里。',
       '舞狮头师傅是根据1980年代安祥山3号一家真实的店画的；纸面具小贩画的是1980年代在街头做买卖的杨万国（Yeo Ban Kok）。人行道上，还坐着戴红头巾的三水妇女。'
     ],
     storyEn: [
-      'At the corner of South Bridge Road and Mohamed Ali Lane, Yip painted several old trades: a mamak store selling old-school snacks, a lion-dance head maker, and a seller of paper masks and puppets.',
+      'On the side wall of 227 South Bridge Road are four murals Yip painted in 2018, titled only in English: Paper Mask & Puppet Seller, Mamak Store, Lion Dance Head Maker and The Window.',
+      'The mamak store is Abdul Kadir’s shop in Sago Lane, which Yip knew as a boy. The Window shows the Kadir family and the Lee family of lion-head makers: families of different races, languages and religions once lived in the same shophouse.',
       'The lion-dance workshop is based on a real shop at No. 3 Ann Siang Hill in the 1980s, and the mask seller is Yeo Ban Kok, who plied his trade in the 1980s. Samsui women in red headscarves watch from the pavement.'
     ],
     words: [
@@ -603,7 +610,8 @@ export const STOPS = [
     look: [
       { zh: '找一找舞狮头师傅工作台上的狮头。', en: 'Find the lion head on the craftsman’s bench.' },
       { zh: '嘛嘛店里有哪些你吃过的零食？', en: 'Which snacks in the mamak store have you eaten?' },
-      { zh: '戴红头巾的三水妇女坐在哪里？', en: 'Where are the Samsui women sitting?' }
+      { zh: '戴红头巾的三水妇女坐在哪里？', en: 'Where are the Samsui women sitting?' },
+      { zh: '看“窗”这幅画：哪些细节告诉你，住在里面的是不同种族的人家？', en: 'Look at The Window: which details tell you families of different races lived there?' }
     ],
     quiz: {
       qZh: '画里的舞狮头师傅，是根据哪里的一家真实店铺画的？', qEn: 'The lion-dance head maker is based on a real shop where?',
@@ -612,7 +620,7 @@ export const STOPS = [
       whyZh: '那家店在1980年代的安祥山3号。', whyEn: 'The shop was at No. 3 Ann Siang Hill in the 1980s.'
     },
     think: { zh: '画里的旧行业，今天大多消失了。你觉得哪一种值得保存？可以怎样保存？', en: 'Most of these trades have disappeared. Which one is worth keeping alive, and how?' },
-    sources: ['cts-oldtrades', 'scmp-murals', 'ms-2021'],
+    sources: ['yc-list', 'yc-window', 'yc-mamak', 'yc-lion', 'yc-mask', 'cts-oldtrades', 'scmp-murals', 'ms-2021'],
     flags: ['mural']
   },
 
@@ -691,6 +699,18 @@ export const REFLECTION = [
 ];
 
 export const SOURCES = {
+  'yc-list': ['Yip Yew Chong: list of murals and locations', 'https://yipyc.com/ycs-bypictures/'],
+  'yc-thk': ['Yip Yew Chong: Thian Hock Keng Mural 天福宫壁画', 'https://yipyc.com/blog/2016/11/11/thian-hock-keng-mural-%e5%a4%a9%e7%a6%8f%e5%ae%ab%e5%a3%81%e7%94%bb/'],
+  'yc-midautumn': ['Yip Yew Chong: Mid-Autumn Festival 庆中秋', 'https://yipyc.com/blog/2019/04/22/lantern-festival/'],
+  'yc-market': ['Yip Yew Chong: Chinatown Market', 'https://yipyc.com/blog/2022/03/03/chinatown-market/'],
+  'yc-clog': ['Yip Yew Chong: Clog Maker & Kitchenware Shop 木屐与缸瓦铺', 'https://yipyc.com/blog/2023/06/10/clog-maker-kitchenware-shop-%e6%9c%a8%e5%b1%90%e4%b8%8e%e7%bc%b8%e7%93%a6%e9%93%ba/'],
+  'yc-home': ['Yip Yew Chong: My Chinatown Home 我家牛车水', 'https://yipyc.com/blog/2019/04/26/my-chinatown-home-%e6%88%91%e5%ae%b6%e7%89%9b%e8%bd%a6%e6%b0%b4/'],
+  'yc-opera': ['Yip Yew Chong: Cantonese Opera 做大戏', 'https://yipyc.com/blog/2019/04/26/cantonese-opera-%e5%81%9a%e5%a4%a7%e6%88%8f/'],
+  'yc-letter': ['Yip Yew Chong: Letter Writer 写信佬·妙手挥春', 'https://yipyc.com/blog/2019/04/26/letter-writer-%e5%af%ab%e4%bf%a1%e4%bd%ac-%e5%a6%99%e6%89%8b%e6%8f%ae%e6%98%a5/'],
+  'yc-window': ['Yip Yew Chong: The Window', 'https://yipyc.com/blog/2018/11/02/the-window/'],
+  'yc-mamak': ['Yip Yew Chong: Mamak Store', 'https://yipyc.com/blog/2018/10/09/mamak-store/'],
+  'yc-lion': ['Yip Yew Chong: Lion Dance Head Maker', 'https://yipyc.com/blog/2018/10/09/lion-dance-head-maker/'],
+  'yc-mask': ['Yip Yew Chong: Paper Mask & Puppet Seller', 'https://yipyc.com/blog/2019/04/22/paper-mask-puppet-seller/'],
   'roots-kreta': ['NHB Roots: Kreta Ayer Heritage Gallery', 'https://www.roots.gov.sg/en/stories-landing/stories/Kreta-Ayer-Heritage-Gallery'],
   'ura-ktay': ['URA Conservation Portal: Kreta Ayer', 'https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/ktay/'],
   'nlb-pagoda': ['NLB Infopedia: Pagoda Street', 'https://eresources.nlb.gov.sg/infopedia/articles/SIP_321_2005-01-11.html'],
