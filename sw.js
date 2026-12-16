@@ -1,5 +1,5 @@
 // Offline support for the learning journey. Caches the app's own files only.
-const CACHE = 'chinatown-trails-v3';
+const CACHE = 'chinatown-trails-v4';
 const CORE = [
   './', 'index.html', 'css/app.css', 'fonts/fonts.css', 'manifest.webmanifest',
   'js/app.js', 'js/data.js', 'js/map.js', 'js/scene.js', 'js/walk.js', 'js/storage.js',

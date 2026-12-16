@@ -78,7 +78,7 @@ function openStop(id, { fly = false } = {}) {
   const flags = (s.flags || []).filter(f => FLAG_TEXT[f]);
   const isMural = s.theme === 'mural';
   $('#stopBody').innerHTML = `
-    <p class="where"><svg aria-hidden="true"><use href="#i-pin"/></svg><span lang="en">${esc(s.where)}</span>${s.year ? `<span class="year">${esc(s.year)}</span>` : ''}</p>
+    <p class="where"><svg aria-hidden="true"><use href="#i-pin"/></svg><span lang="en">${esc(s.where)}</span>${s.year ? `<span class="year">${esc(s.year)}</span>` : ''}<a class="streetview" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=${s.lat},${s.lng}" target="_blank" rel="noopener">看街景<span class="gl" lang="en">Street View</span></a></p>
     ${flags.map(f => `<p class="notice">${esc(FLAG_TEXT[f][0])}<span class="en" lang="en">${esc(FLAG_TEXT[f][1])}</span></p>`).join('')}
     <section aria-labelledby="h-story"><h3 id="h-story">故事<span class="gl" lang="en">Story</span></h3>
       ${s.storyZh.map((p, i) => paraBlock(p, s.storyEn[i], i)).join('')}

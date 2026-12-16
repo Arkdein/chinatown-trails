@@ -203,6 +203,9 @@ body.en-on .plaque-theme .gl { display: inline; margin-left: 6px; font-size: 1em
 body.en-on .panel-body h3 .gl { display: inline; }
 .where { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 14px; color: var(--ink-2); margin: 12px 0 0; }
 .where svg { color: var(--c); }
+.where .streetview { margin-left: auto; padding: 4px 10px; border: 1px solid var(--c); border-radius: 999px; color: var(--c); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.where .streetview:hover, .where .streetview:focus-visible { background: var(--c); color: #fff; }
+body.en-on .where .streetview .gl { display: inline; margin-left: 4px; }
 .year { margin-left: auto; font-weight: 600; color: var(--c); }
 .notice { margin: 12px 0 0; padding: 10px 12px; border-radius: 10px; background: #fff4dc; border-left: 4px solid var(--gold); font-size: 14.5px; }
 .notice.soft { background: #eef3fb; border-left-color: #2b5fa8; }
