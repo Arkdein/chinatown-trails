@@ -698,6 +698,26 @@ export const REFLECTION = [
   { zh: '叶耀宗用壁画保存记忆。你会用什么方式，保存你所住社区的故事？', en: 'Yip Yew Chong keeps memories alive in murals. How would you keep your own neighbourhood’s stories?' }
 ];
 
+// Real photos on the 3D landmark fronts (textures/<id>.jpg, cut-out mask textures/<id>-a.jpg).
+// All from Wikimedia Commons under open licences; each was cropped, cut out along the building and resized.
+const BY_SA_4 = ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'];
+export const PHOTOS = {
+  thianhockkeng: { mask: true, title: '2016 Singapur, Chinatown, Ulica Telok Ayer, Thian Hock Keng (01)', author: 'Marcin Konsek', lic: BY_SA_4,
+    page: 'https://commons.wikimedia.org/wiki/File:2016_Singapur,_Chinatown,_Ulica_Telok_Ayer,_Thian_Hock_Keng_(01).jpg' },
+  buddhatooth: { mask: true, title: '2016 Singapur, Chinatown, Świątynia i Muzeum Relikwi Zęba Buddy (04)', author: 'Marcin Konsek', lic: BY_SA_4, night: true,
+    page: 'https://commons.wikimedia.org/wiki/File:2016_Singapur,_Chinatown,_%C5%9Awi%C4%85tynia_i_Muzeum_Relikwi_Z%C4%99ba_Buddy_(04).jpg' },
+  mariamman: { mask: true, title: 'Gopuram of Sri Mariamman Temple, Singapore, 20240122 0842 2942', author: 'Jakub Hałun', lic: ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'],
+    page: 'https://commons.wikimedia.org/wiki/File:Gopuram_of_Sri_Mariamman_Temple,_Singapore,_20240122_0842_2942.jpg' },
+  jamae: { mask: true, title: 'MasjidJamae-Singapore-20070219', author: 'LilMudPie (Flickr)', lic: ['CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/'],
+    page: 'https://commons.wikimedia.org/wiki/File:MasjidJamae-Singapore-20070219.jpg' },
+  fuktakchi: { mask: true, title: 'Fuk Tak Chi Museum', author: 'Terence Ong', lic: ['CC BY 2.5', 'https://creativecommons.org/licenses/by/2.5/'],
+    page: 'https://commons.wikimedia.org/wiki/File:Fuk_Tak_Chi_Museum.JPG' },
+  yuehhaiching: { mask: false, title: '20221203 Yueh Hai Ching', author: 'Earthkingfather', lic: BY_SA_4,
+    page: 'https://commons.wikimedia.org/wiki/File:20221203_Yueh_Hai_Ching.jpg' },
+  shophouse: { mask: false, title: 'Shophouses in Temple Street, Chinatown, Singapore', author: 'Nicolas Lannuzel', lic: ['CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/'],
+    page: 'https://commons.wikimedia.org/wiki/File:Shophouses_in_Temple_Street,_Chinatown,_Singapore_(15046353490).jpg' }
+};
+
 export const SOURCES = {
   'yc-list': ['Yip Yew Chong: list of murals and locations', 'https://yipyc.com/ycs-bypictures/'],
   'yc-thk': ['Yip Yew Chong: Thian Hock Keng Mural 天福宫壁画', 'https://yipyc.com/blog/2016/11/11/thian-hock-keng-mural-%e5%a4%a9%e7%a6%8f%e5%ae%ab%e5%a3%81%e7%94%bb/'],

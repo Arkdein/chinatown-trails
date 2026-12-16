@@ -1,10 +1,13 @@
 // Offline support for the learning journey. Caches the app's own files only.
-const CACHE = 'chinatown-trails-v2';
+const CACHE = 'chinatown-trails-v3';
 const CORE = [
   './', 'index.html', 'css/app.css', 'fonts/fonts.css', 'manifest.webmanifest',
   'js/app.js', 'js/data.js', 'js/map.js', 'js/scene.js', 'js/walk.js', 'js/storage.js',
   'vendor/three.module.min.js', 'vendor/addons/controls/OrbitControls.js', 'vendor/addons/utils/BufferGeometryUtils.js',
-  'icons/icon.svg', 'icons/icon-192.png'
+  'icons/icon.svg', 'icons/icon-192.png',
+  // landmark photos (about 0.6 MB in all)
+  ...['thianhockkeng', 'buddhatooth', 'mariamman', 'jamae', 'fuktakchi'].flatMap(n => [`textures/${n}.jpg`, `textures/${n}-a.jpg`]),
+  'textures/yuehhaiching.jpg', 'textures/shophouse.jpg'
 ];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {

@@ -64,6 +64,27 @@ Facts were checked on 16 December 2026. Each one was read on the page listed, no
 
 The app has no pictures of the murals, only descriptions and a link to the artist's website (https://yipyc.com). Each mural stop's sources link to the artist's own post about that mural, where students can see his photos.
 
+## 建筑照片 Building photos
+
+3D 地图上七座地标的正面用的是真实照片，全部来自 Wikimedia Commons，都是开放授权（没有“禁止改作”的授权）。每张照片都经过裁剪、沿着建筑轮廓抠图（另存一张遮罩图）和缩小，放在 `textures/` 文件夹里。应用里每一站的“资料来源”也注明了照片的作者和授权。照片里没有壁画或雕塑作品。
+
+The fronts of seven landmarks in the 3D map use real photos, all from Wikimedia Commons under open licences (none with a no-derivatives term). Each photo was cropped, cut out along the building's outline (with a separate mask image) and resized, and is kept in `textures/`. Each stop's Sources panel in the app also credits the photo. No mural or sculpture appears in these photos.
+
+| 地标 Landmark | 文件 File | 作者 Author | 授权 Licence | 原图 Source page |
+|---|---|---|---|---|
+| 天福宫 Thian Hock Keng | `thianhockkeng.jpg`, `thianhockkeng-a.jpg` | Marcin Konsek | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [2016 Singapur, Chinatown, Ulica Telok Ayer, Thian Hock Keng (01)](https://commons.wikimedia.org/wiki/File:2016_Singapur,_Chinatown,_Ulica_Telok_Ayer,_Thian_Hock_Keng_(01).jpg) |
+| 新加坡佛牙寺龙华院 Buddha Tooth Relic Temple | `buddhatooth.jpg`, `buddhatooth-a.jpg` | Marcin Konsek | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [2016 Singapur, Chinatown, Świątynia i Muzeum Relikwi Zęba Buddy (04)](https://commons.wikimedia.org/wiki/File:2016_Singapur,_Chinatown,_%C5%9Awi%C4%85tynia_i_Muzeum_Relikwi_Z%C4%99ba_Buddy_(04).jpg) (夜景 night photo) |
+| 马里安曼兴都庙 Sri Mariamman Temple | `mariamman.jpg`, `mariamman-a.jpg` | Jakub Hałun | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Gopuram of Sri Mariamman Temple, Singapore, 20240122 0842 2942](https://commons.wikimedia.org/wiki/File:Gopuram_of_Sri_Mariamman_Temple,_Singapore,_20240122_0842_2942.jpg) |
+| 詹美回教堂 Masjid Jamae | `jamae.jpg`, `jamae-a.jpg` | LilMudPie (Flickr) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [MasjidJamae-Singapore-20070219](https://commons.wikimedia.org/wiki/File:MasjidJamae-Singapore-20070219.jpg) |
+| 福德祠 Fuk Tak Chi | `fuktakchi.jpg`, `fuktakchi-a.jpg` | Terence Ong | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) (one of the file's licences) | [Fuk Tak Chi Museum](https://commons.wikimedia.org/wiki/File:Fuk_Tak_Chi_Museum.JPG) |
+| 粤海清庙 Yueh Hai Ching Temple | `yuehhaiching.jpg` | Earthkingfather | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [20221203 Yueh Hai Ching](https://commons.wikimedia.org/wiki/File:20221203_Yueh_Hai_Ching.jpg) |
+| 店屋（第2站）Shophouse (stop 2) | `shophouse.jpg` | Nicolas Lannuzel | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Shophouses in Temple Street, Chinatown, Singapore](https://commons.wikimedia.org/wiki/File:Shophouses_in_Temple_Street,_Chinatown,_Singapore_(15046353490).jpg) |
+
+- 改动：裁剪、抠图、缩小、压缩。 Changes made: cropped, cut out, resized and compressed.
+- **相同方式共享 Share-alike**：标明 CC BY-SA 的照片，改过的版本（`textures/` 里的文件）也按同一授权（CC BY-SA 4.0 或 2.0）提供。 The edited versions of the CC BY-SA photos (the files in `textures/`) are shared under the same licence (CC BY-SA 4.0 or 2.0 respectively).
+- 店屋照片摄于登婆街（Temple Street），在宝塔街旁边，用来代表这一带的店屋。 The shophouse photo was taken on Temple Street, next to Pagoda Street, and stands for the shophouses of the area.
+- 没有用 Google 街景或地图的图像。 No Google Street View or Maps imagery is used.
+
 ## 第三方软件 Third-party software
 - three.js 0.170.0, MIT licence: `vendor/THREE-LICENSE`
 - Noto Serif SC, SIL Open Font License 1.1: `fonts/OFL.txt`

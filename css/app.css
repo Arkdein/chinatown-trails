@@ -244,6 +244,7 @@ textarea:focus, .field input:focus { border-color: var(--jade-700); outline: non
 .sources summary .gl { display: none; }
 body.en-on .sources summary .gl { display: inline; margin-left: 6px; }
 .sources ul { padding-left: 18px; }
+.sources .photo-credit { margin: 10px 0 0; color: var(--ink-2); line-height: 1.5; }
 .panel-foot { display: flex; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--celadon-200); background: var(--paper); }
 .panel-foot .btn { flex: 1; padding: 6px 8px; }
 .lead { font-size: 16px; }

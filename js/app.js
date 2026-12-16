@@ -1,4 +1,4 @@
-import { STOPS, THEMES, ROUTE, REFLECTION, SOURCES, ARTIST_SITE } from './data.js';
+import { STOPS, THEMES, ROUTE, REFLECTION, SOURCES, ARTIST_SITE, PHOTOS } from './data.js';
 import { store } from './storage.js';
 import { createOnsite } from './walk.js';
 
@@ -9,6 +9,12 @@ const no = id => ROUTE.indexOf(id) + 1;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const inTheme = (s, t) => !t || s.theme === t || (s.also || []).includes(t);
 const touch = window.matchMedia('(pointer: coarse)').matches;
+// credit line for the real photo on this stop's 3D building, if it has one
+function photoCredit(id) {
+  const p = PHOTOS[id]; if (!p) return '';
+  return `<p class="photo-credit">3D 模型上的建筑照片${p.night ? '（夜景）' : ''}：<a href="${p.page}" target="_blank" rel="noopener" lang="en">“${esc(p.title)}”</a>，<span lang="en">${esc(p.author)}</span>，<a href="${p.lic[1]}" target="_blank" rel="noopener" lang="en">${esc(p.lic[0])}</a>。经过裁剪、抠图和缩小。
+    <span class="en" lang="en">Building photo on the 3D model${p.night ? ' (taken at night)' : ''}: “${esc(p.title)}” by ${esc(p.author)}, ${esc(p.lic[0])}, via Wikimedia Commons. Cropped, cut out and resized.</span></p>`;
+}
 
 let scene = null, current = null, filter = null, mode = 'overview';
 
@@ -96,6 +102,7 @@ function openStop(id, { fly = false } = {}) {
     </section>
     <details class="sources"><summary>资料来源<span class="gl" lang="en">Sources</span></summary>
       <ul>${s.sources.map(k => `<li><a href="${SOURCES[k][1]}" target="_blank" rel="noopener" lang="en">${esc(SOURCES[k][0])}</a></li>`).join('')}</ul>
+      ${photoCredit(id)}
     </details>`;
   const body = $('#stopBody');
   body.querySelectorAll('.en-peek').forEach(b => b.addEventListener('click', () => { const open = b.parentElement.classList.toggle('peek'); b.setAttribute('aria-expanded', String(open)); }));

@@ -57,6 +57,12 @@ English support is off by default. Students turn it on with the EN button at the
 
 The app has no pictures of Yip Yew Chong's murals, only descriptions and a link to his website. Students see the murals on the wall or on his site. To use mural photos in slides, please ask the artist's permission first. Titles in 《》 are the artist's own Chinese titles. Each stop's sources link to the artist's post about that mural, where his photos can be seen.
 
+## 地标照片 Landmark photos
+
+3D 地图上七座地标（天福宫、佛牙寺、马里安曼兴都庙、詹美回教堂、福德祠、粤海清庙和第2站的店屋）的正面贴了真实照片，其他街屋还是简单的模型。照片都是 Wikimedia Commons 上开放授权的照片，作者和授权写在每站的“资料来源”和 SOURCES.md 里。佛牙寺的照片是夜景。照片贴在建筑正面，从侧面看会比较平。
+
+Seven landmarks in the 3D map (Thian Hock Keng, the Buddha Tooth Relic Temple, Sri Mariamman Temple, Masjid Jamae, Fuk Tak Chi, Yueh Hai Ching and the stop 2 shophouse) now show real photos on their fronts; the rest of the street stays simple. The photos are openly licensed from Wikimedia Commons and credited in each stop's Sources panel and in SOURCES.md. The Buddha Tooth Relic Temple photo was taken at night. The photos sit on the building fronts, so they look flat from the side.
+
 ## 和课程的联系 Links to learning outcomes
 
 - **21CC**：跨文化意识（华人、印度人、马来穆斯林的宗教场所在同一条路上）、批判思考（比较不同来源）、沟通（拼图分组时用中文讲解）。 21CC: cross-cultural awareness (Chinese, Indian and Malay-Muslim places of worship on one road), critical thinking (comparing sources) and communication (explaining in Chinese during the jigsaw).

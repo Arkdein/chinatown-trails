@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { toXZ, fromXZ, STREETS, BOUNDS, shoreline, reclaimedFromLng } from './map.js';
-import { STOPS, THEMES, ROUTE } from './data.js';
+import { STOPS, THEMES, ROUTE, PHOTOS } from './data.js';
 
 const EYE = 1.6;
 
@@ -152,6 +152,23 @@ function hall(w, h, d, wall, roof, ridge, roofH) {
   return g;
 }
 
+// Real photo of a landmark's front, cut out along its outline (see SOURCES.md for credits).
+// The plane sits just in front of the modelled building. If a photo fails to load, the modelled front stays.
+const texLoader = new THREE.TextureLoader();
+const loadTex = url => new Promise((res, rej) => texLoader.load(url, res, undefined, rej));
+function photoFront(g, id, { w, z, y = 0, hide = [] }) {
+  const p = PHOTOS[id]; if (!p) return;
+  const mat = new THREE.MeshBasicMaterial({ color: 0xeeeeee, alphaTest: 0.5 });
+  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), mat); mesh.visible = false; g.add(mesh);
+  Promise.all([loadTex(`textures/${id}.jpg`), p.mask ? loadTex(`textures/${id}-a.jpg`) : null]).then(([map, alpha]) => {
+    map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 4;
+    mat.map = map; if (alpha) mat.alphaMap = alpha; mat.needsUpdate = true;
+    const h = w * map.image.height / map.image.width;
+    mesh.scale.set(w, h, 1); mesh.position.set(0, y + h / 2, z); mesh.visible = true;
+    for (const o of hide) o.visible = false;
+  }).catch(() => {});
+}
+
 // ── landmarks, keyed by stop id ──
 const LANDMARKS = {
   thianhockkeng(g) { // faces Telok Ayer St (east)
@@ -159,6 +176,7 @@ const LANDMARKS = {
     const front = hall(24, 6, 10, '#cfc7b8', '#6f7d76', '#c8553d', 3.6); front.position.z = 18; g.add(front);
     const main = hall(22, 7, 14, '#d9cfbd', '#5f6f68', '#c8553d', 4.4); main.position.z = -8; g.add(main);
     g.add(box(10, 0.3, 12, '#a99f8f', 0, 0, 6)); // courtyard
+    photoFront(g, 'thianhockkeng', { w: 24, z: 24.4 });
     return { w: 30, d: 54 };
   },
   buddhatooth(g) {
@@ -172,6 +190,7 @@ const LANDMARKS = {
       else { const r = hipRoof(w, 7, d, roof); r.position.y = y + 0.8; g.add(r); }
     }
     const fin = new THREE.Mesh(new THREE.ConeGeometry(0.8, 4, 8), lambert('#d4a63a', { emissive: '#3c2a00' })); fin.position.y = y + 9.5; g.add(fin);
+    photoFront(g, 'buddhatooth', { w: 46, z: 20.6 });
     return { w: 46, d: 40 };
   },
   mariamman(g) { // gopuram faces South Bridge Rd
@@ -190,29 +209,46 @@ const LANDMARKS = {
     const barrel = new THREE.Mesh(new THREE.CylinderGeometry(d / 2, d / 2, w, 14, 1, false, 0, Math.PI), lambert('#f0c46f'));
     barrel.rotation.z = Math.PI / 2; barrel.rotation.y = Math.PI / 2; barrel.position.set(0, y, 22); g.add(barrel);
     for (let k = -2; k <= 2; k++) { const f = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.4, 6), lambert('#d4a63a')); f.position.set(k * w / 5, y + d / 2 + 0.6, 22); g.add(f); }
+    photoFront(g, 'mariamman', { w: 13, z: 26.1, y: 1.4 }); // photo stops above head height at the door
     return { w: 38, d: 50 };
   },
   jamae(g) {
     g.add(box(20, 8, 24, '#eef2e6', 0, 0, -4));
-    g.add(box(12, 9, 3, '#e3eedf', 0, 0, 9.5));
+    const gate = box(12, 9, 3, '#e3eedf', 0, 0, 9.5); g.add(gate);
+    const towers = [gate];
     for (const sx of [-8, 8]) {
       let y = 0, r = 1.9;
       for (let k = 0; k < 8; k++) {
         const seg = new THREE.Mesh(new THREE.CylinderGeometry(r * 0.96, r, 2.4, 8), lambert(k % 2 ? '#bfe0c7' : '#f2f5ec'));
-        seg.position.set(sx, y + 1.2, 9.5); g.add(seg);
+        seg.position.set(sx, y + 1.2, 9.5); g.add(seg); towers.push(seg);
         const ring = new THREE.Mesh(new THREE.CylinderGeometry(r * 1.12, r * 1.12, 0.3, 8), lambert('#8fbf9e'));
-        ring.position.set(sx, y + 2.4, 9.5); g.add(ring);
+        ring.position.set(sx, y + 2.4, 9.5); g.add(ring); towers.push(ring);
         y += 2.55; r *= 0.94;
       }
-      const dome = new THREE.Mesh(new THREE.SphereGeometry(r * 1.05, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), lambert('#e9efe2')); dome.position.set(sx, y, 9.5); g.add(dome);
+      const dome = new THREE.Mesh(new THREE.SphereGeometry(r * 1.05, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), lambert('#e9efe2')); dome.position.set(sx, y, 9.5); g.add(dome); towers.push(dome);
     }
+    // the photo shows the gate and both minarets, so the modelled ones step aside once it loads
+    photoFront(g, 'jamae', { w: 15, z: 9.5, hide: towers });
     return { w: 22, d: 28 };
   },
-  fuktakchi(g) { g.add(hall(12, 5, 14, '#c9473b', '#6c6f69', '#e9e2d4', 3)); g.add(box(12.4, 1, 14.4, '#f2ede3')); return { w: 14, d: 16 }; },
+  fuktakchi(g) {
+    g.add(hall(12, 5, 14, '#c9473b', '#6c6f69', '#e9e2d4', 3)); g.add(box(12.4, 1, 14.4, '#f2ede3'));
+    photoFront(g, 'fuktakchi', { w: 14, z: 8.6 });
+    return { w: 14, d: 16 };
+  },
   yuehhaiching(g) {
     for (const sx of [-8, 8]) { const h = hall(13, 6, 18, '#d8cbb6', '#7a6a5c', '#d9612f', 4.2); h.position.x = sx; g.add(h); }
     g.add(box(32, 3, 1, '#cfc2ad', 0, 0, -11));
+    photoFront(g, 'yuehhaiching', { w: 30, z: 10.8 });
     return { w: 32, d: 24 };
+  },
+  shophouse(g) { // one Late-style double shophouse: five-foot way below, photographed upper floors above
+    g.add(box(13, 12.4, 14, '#f0c79a'));
+    g.add(box(13, 3.4, 2.2, '#5a4a3c', 0, 0, 6)); // shaded five-foot way
+    for (const x of [-6.2, -2.1, 2.1, 6.2]) g.add(box(0.6, 3.4, 0.6, '#efd2ad', x, 0, 7.1));
+    const r = hipRoof(13.4, 2.4, 14.4, '#b5583c'); r.position.y = 12.4; g.add(r);
+    photoFront(g, 'shophouse', { w: 13, z: 7.5, y: 3.4 });
+    return { w: 14, d: 15, setback: true }; // stop pin is on the street, so the building steps back to the kerb line
   },
   'samsui-sculpture'(g) {
     g.add(box(6, 0.6, 2.6, '#bdb6aa'));
@@ -319,8 +355,15 @@ export function createScene(canvas, labelsEl, { onPick, onNear } = {}) {
     const build = LANDMARKS[s.id];
     if (build) {
       const g = new THREE.Group(); const fp = build(g);
-      g.position.set(p.x, 0, p.z); g.rotation.y = faceStreet(p.x, p.z, st => !st.reclaimed);
-      scene.add(g); stopGroup[s.id] = g; g.userData.reach = Math.max(fp.w, fp.d) / 2 + 20; rectMark(p.x, p.z, fp.w + 2, fp.d + 2, g.rotation.y, 2);
+      let bx = p.x, bz = p.z;
+      if (fp.setback) {
+        const n = nearestOnStreets(p.x, p.z, st => !st.reclaimed), need = n.s.w / 2 + 2 + fp.d / 2;
+        let ux = p.x - n.px, uz = p.z - n.pz; const L = Math.hypot(ux, uz);
+        if (L < 0.01) { ux = -n.dz; uz = n.dx; } else { ux /= L; uz /= L; }
+        bx = n.px + ux * need; bz = n.pz + uz * need;
+      }
+      g.position.set(bx, 0, bz); g.rotation.y = faceStreet(bx, bz, st => !st.reclaimed);
+      scene.add(g); stopGroup[s.id] = g; g.userData.reach = Math.max(fp.w, fp.d) / 2 + 20; rectMark(bx, bz, fp.w + 2, fp.d + 2, g.rotation.y, 2);
     } else if (s.theme === 'mural') {
       const n = nearestOnStreets(p.x, p.z);
       let bx = p.x, bz = p.z; const need = n.s.w / 2 + 3;
